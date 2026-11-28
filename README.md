@@ -46,7 +46,7 @@ To run this project locally, follow these steps:
 **1. Clone the repository:**
 ```bash
 git clone https://github.com/Saif-F-Ali/movie-watchlist-review-api.git
-cd your-repo-name
+cd movie-watchlist-review-api
 ```
 
 **2. Create and activate a virtual environment:**
