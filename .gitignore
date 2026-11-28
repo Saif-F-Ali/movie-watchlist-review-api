@@ -1,0 +1,21 @@
+# Freebuff logs and docs
+backend.log
+frontend.log
+DFRdocs.md
+RecentNotes.md
+image*.png
+
+# Python / Django
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+staticfiles/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# System
+.DS_Store
