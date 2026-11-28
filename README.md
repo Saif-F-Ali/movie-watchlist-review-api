@@ -45,7 +45,7 @@ To run this project locally, follow these steps:
 
 **1. Clone the repository:**
 ```bash
-git clone https://github.com/Saif-F-Ali/Portfolio/Backend.git
+git clone https://github.com/Saif-F-Ali/movie-watchlist-review-api.git
 cd your-repo-name
 ```
 
