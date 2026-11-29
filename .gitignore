@@ -9,8 +9,9 @@ image*.png
 __pycache__/
 *.pyc
 db.sqlite3
-.env
+.env.txt
 staticfiles/
+data.json
 
 # Frontend
 node_modules/
