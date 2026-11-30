@@ -36,6 +36,10 @@ DEBUG = os.environ.get('DEBUG', 'False') == 'True'
 
 ALLOWED_HOSTS = ['127.0.0.1', 'localhost', '*.up.railway.app']
 
+CSRF_TRUSTED_ORIGINS = [
+    'https://*.up.railway.app',
+]
+
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
