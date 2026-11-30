@@ -2,7 +2,8 @@
 // forwards them to Django; nothing needs an absolute host here.
 import { clearSession, readToken } from '../auth/session.js'
 
-const BASE_URL = '/api'
+// const BASE_URL = '/api'
+const BASE_URL = import.meta.env.VITE_API_URL || '/api'
 
 export class ApiError extends Error {
   constructor(message, status, body) {
