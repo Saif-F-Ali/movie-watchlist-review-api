@@ -109,10 +109,10 @@ Set `VITE_API_URL` in a `.env` file to point at your local backend (e.g. `VITE_A
 | `POST` | `/api/account/login/` | Login and receive a token | Public |
 | `GET` | `/api/watch/platforms/` | List all platforms | Authenticated |
 | `POST` | `/api/watch/platforms/` | Create a new platform | Admin/Staff only |
-| `GET` | `/api/watch/` | List all movies (paginated) | Authenticated |
+| `GET` | `/api/watch/` | List all movies (paginated) | Public |
 | `POST` | `/api/watch/` | Create a new movie | Admin/Staff only |
-| `GET` | `/api/watch/{id}/` | Retrieve a specific movie | Authenticated |
-| `GET` | `/api/watch/{id}/revs/` | List all reviews for a movie | Authenticated |
+| `GET` | `/api/watch/{id}/` | Retrieve a specific movie | Public |
+| `GET` | `/api/watch/{id}/revs/` | List all reviews for a movie | Public |
 | `POST` | `/api/watch/{id}/revs/create/` | Add a review for a movie | Authenticated |
 | `GET` | `/api/watch/user-revs/?username=` | List all reviews for a reviewer | Authenticated |
 
